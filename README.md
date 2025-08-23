@@ -16,10 +16,12 @@ Python / Django / FastAPI / TypeScript / React / Spark / Kafka / OpenSearch / Do
 
 ### Not so great highlights :))
 
-<div style="display: flex; justify-content: start; gap: 20px">
-  <img src="https://github-readme-stats.vercel.app/api?username=khasizadaj&show_icons=true&theme=radical" style="height:160px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khasizadaj&layout=compact" style="height:160px"/>
-</div>
+<table>
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=khasizadaj&show_icons=true&theme=radical" height="160"/></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khasizadaj&layout=compact" height="160"/></td>
+  </tr>
+</table>
 
 <br/>
 
