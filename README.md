@@ -23,8 +23,8 @@ Python / Django / FastAPI / TypeScript / React / Spark / Kafka / OpenSearch / Do
 
 <br/>
 
-> [!note] Credits to [Github Readme Stats](https://github.com/anuraghazra/github-readme-stats
+> Gonna make it `A` this year!
 
 <br/>
 
-> Gonna make it `A` this year!
+> Credits to [Github Readme Stats](https://github.com/anuraghazra/github-readme-stats
